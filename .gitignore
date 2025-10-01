@@ -9,12 +9,8 @@
 # -> **/Nombre.py
 
 # ----------------------------------------------------------------------
-#! con esto el archivo Git (no mostrará su estado) ERROR
-**/.ignorado.py
 
-# Ya no cogerá devido que fue creado antes
+#! con esto el archivo Git (no mostrará su estado) 
 ignorado.py
-# ----------------------------------------------------------------------
 
-# Ahora sí ya no mostrara su estado
-reignorado.py
+# ----------------------------------------------------------------------
