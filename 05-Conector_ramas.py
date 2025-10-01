@@ -1,0 +1,1 @@
+"con (git merge) reflejamos datos en otra rama"
