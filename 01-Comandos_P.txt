@@ -33,4 +33,11 @@ git queramos(git tree)                                              -> ejecutamo
 git branch nueva_funcionalidad                                      -> creando rama
 git switch nueva_funcionalidad                                      -> accediendo rama
 
-git merge name_rama                                                 -> reflejamos datos en otra rama
+git merge name_rama             (1.3 "copio pegue")                 -> reflejamos datos en otra rama
+
+----------------------------------------------------------------------
+-> 1.4 Cambios temporales <-
+
+git stash                       (guarda localmente)                 -> no genera commit
+git stash pop                   (regresa a ese estado)
+git stash list                  (mustra los stash activos)
