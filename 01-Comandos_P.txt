@@ -41,3 +41,4 @@ git merge name_rama             (1.3 "copio pegue")                 -> reflejamo
 git stash                       (guarda localmente)                 -> no genera commit
 git stash pop                   (regresa a ese estado)
 git stash list                  (mustra los stash activos)
+git stash drop                  (borra el stash activos)
