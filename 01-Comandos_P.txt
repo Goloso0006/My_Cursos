@@ -42,3 +42,8 @@ git stash                       (guarda localmente)                 -> no genera
 git stash pop                   (regresa a ese estado)
 git stash list                  (mustra los stash activos)
 git stash drop                  (borra el stash activos)
+
+----------------------------------------------------------------------
+-> eliminando ramas <-
+
+git branch -d nueva_funcionalidad                                   -> todo cambio queda histirial
