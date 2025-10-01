@@ -1,0 +1,9 @@
+1.1 "TODO LO QUE HAGAMOS TIENE QUE ESTAR ASOCIADO A ALGUIEN" 
+
+Git 
+-> codigo abierto se puede leer desde (github)
+-> sitema de control de versiones destribuido
+-> sitema de control de versiones destribuido (histirial, de cambios)
+-> cada commit tiene su hash (identificador unico)
+
+1.2 los alias son atajos para no escribir comandos largos

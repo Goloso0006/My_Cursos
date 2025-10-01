@@ -1,0 +1,10 @@
+----------------------------------------------------------
+-------------------- COMANDOS WINDOWS --------------------
+
+dir                         -> mustra los directorios 
+cd Asus                     -> acceder a un directorio
+cd ..                       -> regresar atras
+cd                          -> mustra donde me encuentro
+mkdir "carpeta"             -> crea nuevo directorio
+cls                         -> limpiar consola
+type nul > archivo.py       -> crer un archivo 

@@ -1,0 +1,14 @@
+----------------------------------------------------------
+------------------- COMANDOS INICIALES -------------------
+
+git --versione  -> (git -v)
+git --help      -> (git -h)
+
+
+1.1 Configuracion global
+
+Esto creara una carpeta |.gitconfig | 
+Ubicada -> C:\Users\ASUS
+
+git config --global user.name "Marlon"
+git config --global user.email "canchala@gmail.com"

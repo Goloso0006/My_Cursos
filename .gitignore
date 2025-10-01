@@ -1,0 +1,20 @@
+#? -> Ignorara todo dentro de lacarpeta Nombre
+# Nombre/
+#? Ignorar cualquier carpeta "Nombre" sin importar dónde esté
+# -> **/Nombre/
+
+#|| -> Ignora archivo Nombre.py
+# Nombre.py
+#|| Ignorar cualquier archivo "Nombre.py" en cualquier carpeta
+# -> **/Nombre.py
+
+# ----------------------------------------------------------------------
+#! con esto el archivo Git (no mostrará su estado) ERROR
+**/.ignorado.py
+
+# Ya no cogerá devido que fue creado antes
+ignorado.py
+# ----------------------------------------------------------------------
+
+# Ahora sí ya no mostrara su estado
+reignorado.py

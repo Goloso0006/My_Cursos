@@ -1,0 +1,28 @@
+----------------------------------------------------------------------
+---------------------------- COMANDOS Git ----------------------------
+-> Inicializando git <-
+
+git init
+git status                      (vemos el estado)
+
+----------------------------------------------------------------------
+-> Principales comandos <-
+
+git add comandos.txt            (prepara archivo para fotografia)   -> staging, preparación
+git commit -m "primer commit"   (realizamos las fotografia)         -> comentario obligatorio
+git log                         (ver fotografias realizados)        -> mustra todas
+git checkout archivo.py         (volvemos fotografia anterior)      -> si no realizamos fotografia
+
+git diff                        (mustra cambios realizado)          -> respecto ultima fotografia
+git reset --hard ID             (borra como restaura)
+git reflog                      (historial de movimientos)
+
+git tag v1.0                    (etiquetador)
+git tag                         (mustra lista tags)
+git checkout tags/v1.0          (movemos a esa fotografia)          -> por el etiquetador
+
+----------------------------------------------------------------------
+-> 1.2 Alias <-
+
+git config --global alias.queramos "Codigo que vamos a acortar"     -> creamos
+git queramos(git tree)                                              -> ejecutamos
