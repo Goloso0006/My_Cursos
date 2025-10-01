@@ -46,4 +46,4 @@ git stash drop                  (borra el stash activos)
 ----------------------------------------------------------------------
 -> eliminando ramas <-
 
-git branch -d nueva_funcionalidad                                   -> todo cambio queda histirial
+git branch -d name_rama         (sale flujo Principal)              -> todo cambio queda historial
