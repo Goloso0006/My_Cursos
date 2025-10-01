@@ -26,3 +26,9 @@ git checkout tags/v1.0          (movemos a esa fotografia)          -> por el et
 
 git config --global alias.queramos "Codigo que vamos a acortar"     -> creamos
 git queramos(git tree)                                              -> ejecutamos
+
+----------------------------------------------------------------------
+-> Crando nuevas ramas <-
+
+git branch nueva_funcionalidad                                      -> creando rama
+git switch nueva_funcionalidad                                      -> accediendo rama
