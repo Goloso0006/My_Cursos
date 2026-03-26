@@ -30,10 +30,13 @@ git queramos(git tree)                                              -> ejecutamo
 ----------------------------------------------------------------------
 -> Crando nuevas ramas <-
 
-git branch nueva_funcionalidad                                      -> creando rama
-git switch nueva_funcionalidad                                      -> accediendo rama
+git branch nueva_funcionalidad                            -> creando rama
+git switch nueva_funcionalidad                            -> accediendo rama
+git fetch --all                                           -> trae ramas remotas   
+git branch -a                                             -> mustra ramas locales y remotas
 
-git merge name_rama             (1.3 "copio pegue")                 -> reflejamos datos en otra rama
+
+git merge name_rama             (1.3 "copio pegue")       -> reflejamos datos en otra rama
 
 ----------------------------------------------------------------------
 -> 1.4 Cambios temporales <-
