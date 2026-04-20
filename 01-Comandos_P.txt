@@ -20,6 +20,7 @@ git reflog                      (historial de movimientos)
 git tag v1.0                    (etiquetador)
 git tag                         (mustra lista tags)
 git checkout tags/v1.0          (movemos a esa fotografia)          -> por el etiquetador
+git tag V1.0 ; git push origin V1.0                                 -> crea y sube  
 
 ----------------------------------------------------------------------
 -> 1.2 Alias <-
